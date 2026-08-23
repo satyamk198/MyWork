@@ -1,6 +1,6 @@
-# Aerospace & Robotics Portfolio Website
+# Satyam Kumar — Machine Learning & Robotics Portfolio Website
 
-A sleek, fast, and responsive dark-themed developer portfolio website inspired by [leeiitm.vercel.app](https://leeiitm.vercel.app/). Built with semantic HTML5, modern CSS3 variables, Space Grotesk & Space Mono typography, and optimized for instant zero-configuration deployment on **Vercel**.
+A sleek, fast, and responsive dark-themed developer portfolio website for **Satyam Kumar** (ME23B198, Indian Institute of Technology Madras). Built with semantic HTML5, modern CSS3 variables, Space Grotesk & Space Mono typography, and optimized for instant deployment on **Vercel**.
 
 ---
 
@@ -34,7 +34,7 @@ MyWork/
 3. **Link your local repo and push**:
    ```bash
    git branch -M main
-   git remote add origin https://github.com/<YOUR_GITHUB_USERNAME>/<REPO_NAME>.git
+   git remote add origin https://github.com/satyamk198/<REPO_NAME>.git
    git push -u origin main
    ```
 4. **Deploy on Vercel**:
@@ -52,22 +52,6 @@ MyWork/
 1. Go to [vercel.com](https://vercel.com/) and log in.
 2. Drag and drop the `MyWork` folder directly into the Vercel dashboard.
 3. Click **Deploy**.
-
----
-
-## ✏️ How to Customize Your Content
-
-Open `index.html` in your favorite editor to edit your information:
-
-| Section | What to Edit in `index.html` |
-| :--- | :--- |
-| **Profile & Hero** | Update your name in `<h1>`, institute/personal emails, and short bio in `<p class="hero-tagline">`. |
-| **Avatar Photo** | Replace `assets/avatar.jpeg` with your own image, or update the `src` attribute of `<div class="avatar-wrap"><img ... />`. |
-| **Social Links** | Update the URLs for GitHub, LinkedIn, and Resume in `.hero-links`. |
-| **Experience** | Modify the job titles, companies, dates, and descriptions inside `<section id="experience">`. |
-| **Projects** | Edit project titles, descriptions, tech stack pills, and GitHub repository links in `<section id="projects">`. |
-| **Skills** | Add or remove skill pills under `<section id="skills">`. |
-| **Education** | Update degree, graduation year, institute name, GPA, and coursework under `<section id="education">`. |
 
 ---
 
